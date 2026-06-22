@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Headers">
+      <UniqueIdentifier>{3711819D-3DFD-4385-850D-C4CFE54F9C21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources">
+      <UniqueIdentifier>{02D9826F-6271-40D8-88D4-0A8E88FB45E8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Utils.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="NtStubBuilder.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="NtTypes.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="PrivateNtApi.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="PrivateNtRuntime.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="MyNtExample.h">
+      <Filter>Headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils.cpp">
+      <Filter>Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="MyNtExample.cpp">
+      <Filter>Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="NtStubBuilder.cpp">
+      <Filter>Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="PrivateNtApi.cpp">
+      <Filter>Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="PrivateNtRuntime.cpp">
+      <Filter>Headers</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
