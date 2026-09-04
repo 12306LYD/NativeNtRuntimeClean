@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{30054614-a489-4dba-973c-a1399f16bf1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Utily">
+      <UniqueIdentifier>{108b09f3-e970-469d-aee0-8899d0803b2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Native">
+      <UniqueIdentifier>{fb5bed88-c075-4e34-be5e-a2efea97504b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Example">
+      <UniqueIdentifier>{99b04652-5721-4f50-8aa1-2d33a24dc6d7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleApplication3.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Utily\Utily.cpp">
+      <Filter>Source\Utily</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Native\PrivateNtFuntion.cpp">
+      <Filter>Source\Native</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Native\NtRuntimeInit.cpp">
+      <Filter>Source\Native</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Native\NtImageLoader.cpp">
+      <Filter>Source\Native</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Example\NtExample.cpp">
+      <Filter>Source\Example</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Utily\PeParser.cpp">
+      <Filter>Source\Utily</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Utily\StubAnalyzer.cpp">
+      <Filter>Source\Utily</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Source\Utily\Utily.h">
+      <Filter>Source\Utily</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Native\PrivateNtFuntion.h">
+      <Filter>Source\Native</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Native\NtTypes.h">
+      <Filter>Source\Native</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Native\NtRuntimeInit.h">
+      <Filter>Source\Native</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Native\NtImageLoader.h">
+      <Filter>Source\Native</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Example\NtExample.h">
+      <Filter>Source\Example</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Utily\PeParser.h">
+      <Filter>Source\Utily</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Utily\StubAnalyzer.h">
+      <Filter>Source\Utily</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
